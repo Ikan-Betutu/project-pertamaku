@@ -1,0 +1,2 @@
+# project-pertamaku
+pemula om
